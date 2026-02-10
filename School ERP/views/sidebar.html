@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CBE School ERP</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/sidebar.css">
+</head>
+<body>
+
+<div class="d-flex">
+
+    <!-- Sidebar -->
+    <nav id="sidebar" class="sidebar">
+        <div class="sidebar-header d-flex align-items-center justify-content-between px-3">
+
+            <!--logo-->
+            <div class="logo d-flex align-items-center gap-2">
+                <i class='bx bxs-school bx-sm'></i>
+                <span class="logo-text">CBE ERP</span>
+            </div>
+            <button class="btn btn-sm toggle-btn" id="toggleBtn">
+                <i class='bx bx-menu'></i>
+            </button>
+        </div>
+
+        <ul class="nav flex-column mt-3">
+
+            <!-- Dashboard -->
+            <li class="nav-item">
+                <a class="nav-link active" href="#">
+                    <i class='bx bx-grid-alt'></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <!-- student management -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#studentsMenu">
+                    <i class='bx bx-book-reader'></i>
+                    <span>Student Management</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="studentsMenu">
+                    <li>
+                    <ul class="sub-menu blank" >
+                    <li><a class="link-name" href="settings.php" class="nav-link">Admit/Register Student</a></li>
+                    </li>
+                    </ul>
+                    <li><a href="#" class="nav-link">Student Profiles</a></li>
+                    <li><a href="#" class="nav-link">Class Allocation</a></li>
+                    <li><a href="#" class="nav-link">Student Project</a></li>
+                </ul>
+                
+            </li>
+
+            <!-- Learning Areas -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#learningAreasMenu">
+                    <i class='bx bx-book'></i>
+                    <span>Assessment & Compentency Tracking</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="learningAreasMenu">
+                    <li><a href="#" class="nav-link">Learning Areas/Subjects</a></li>
+                    <li><a href="#" class="nav-link">Assessment</a></li>
+                    <li><a href="#" class="nav-link">Rubrics</a></li>
+                    <li><a href="#" class="nav-link">Core Competencies</a></li>
+                </ul>
+            </li>
+
+            <!-- TimeTable & Scheduling -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#assessmentMenu">
+                    <i class='bx bx-check-shield'></i>
+                    <span>TimeTable & Scheduling</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="assessmentMenu">
+                    <li><a href="#" class="nav-link">Class Timetables</a></li>
+                    <li><a href="#" class="nav-link">Teacher Timetable</a></li>
+                    <li><a href="#" class="nav-link">Exams/Assessment Schedules</a></li>
+                </ul>
+            </li>
+
+            <!-- Fees & Finance -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#financeMenu">
+                    <i class='bx bx-money-withdraw'></i>
+                    <span>Fees & Finance</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="financeMenu">
+                    <li><a href="#" class="nav-link">Fee Structure Setup</a></li>
+                    <li><a href="#" class="nav-link">Fee Billing & Invoicing</a></li>
+                    <li><a href="#" class="nav-link">Payments & Receipts</a></li>
+                    <li><a href="#" class="nav-link">Bursaries & Discount</a></li>
+                    <li><a href="#" class="nav-link">Arrears Management</a></li>
+                    <li><a href="#" class="nav-link">Refunds & Adjustments</a></li>
+                    <li><a href="#" class="nav-link">Expenses & Expenditure</a></li>
+                    <li><a href="#" class="nav-link">Budgeting</a></li>
+                    <li><a href="#" class="nav-link">Procument</a></li>
+                    <li><a href="#" class="nav-link">Accounting & Ledger</a></li>
+                    <li><a href="#" class="nav-link">Financial Reports</a></li>
+                    <li><a href="#" class="nav-link">Compliance & Audit</a></li>
+                    <li><a href="#" class="nav-link">Parent Portal</a></li>
+                </ul>
+            </li>
+
+            <!-- Communication & Notifications -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#communicationMenu">
+                    <i class='bx bx-envelope'></i>
+                    <span>Communication & Notifications</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="communicationMenu">
+                    <li><a href="#" class="nav-link">Channels Setup</a></li>
+                    <li><a href="#" class="nav-link">Contacts & Groups</a></li>
+                    <li><a href="#" class="nav-link">Message Templates</a></li>
+                    <li><a href="#" class="nav-link">Bulk Messaging</a></li>
+                    <li><a href="#" class="nav-link">Automated Alerts</a></li>
+                    <li><a href="#" class="nav-link">Events & Notices</a></li>
+                    <li><a href="#" class="nav-link">Approval & Moderation</a></li>
+                    
+                </ul>
+            </li>
+
+            <!-- Parent Portal -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#parentMenu">
+                    <i class='bx bx-group'></i>
+                    <span>Parent Portal</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="parentMenu">
+                    <li><a href="#" class="nav-link">Dashboard</a></li>
+                    <li><a href="#" class="nav-link">Learner Profile</a></li>
+                    <li><a href="#" class="nav-link">Message Templates</a></li>
+                    <li><a href="#" class="nav-link">Learning Progress</a></li>
+                    <li><a href="#" class="nav-link">Assements & Reports</a></li>
+                    <li><a href="#" class="nav-link">Attendance</a></li>
+                    <li><a href="#" class="nav-link">Fee & Finance</a></li>
+                    <li><a href="#" class="nav-link">Timetable & Activities</a></li>
+                    <li><a href="#" class="nav-link">Documents</a></li>
+                    <li><a href="#" class="nav-link">Transport</a></li>
+                    
+
+                    
+                </ul>
+            </li>
+
+            <!-- Users Portal -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#usersMenu">
+                    <i class='bx bx-user'></i>
+                    <span>Users Portal</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="usersMenu">
+                    <li><a href="#" class="nav-link">Users Accounts</a></li>
+                    <li><a href="#" class="nav-link">Roles & Permissions</a></li>
+                    <li><a href="#" class="nav-link">Staff Users</a></li>
+                    <li><a href="#" class="nav-link">Students</a></li>
+                    <li><a href="#" class="nav-link">Parents/Guardians</a></li>
+                    <li><a href="#" class="nav-link">Approval Workflows</a></li>
+                    <li><a href="#" class="nav-link">Security & Authentication</a></li>
+                    <li><a href="#" class="nav-link">Audit Logs</a></li>
+                    <li><a href="#" class="nav-link">Import/Export</a></li>
+                    
+                    
+
+                    
+                </ul>
+            </li>
+
+
+            <!-- Reports & Analytics -->
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="collapse" href="#reportsMenu">
+                    <i class='bx bx-bar-chart'></i>
+                    <span>Reports & Analytics</span>
+                    <i class='bx bx-chevron-down ms-auto'></i>
+                </a>
+                <ul class="collapse nav flex-column submenu" id="reportsMenu">
+                    <li><a href="#" class="nav-link">Learning Progress Reports</a></li>
+                    <li><a href="#" class="nav-link">Assessment & Rubrics Analytics</a></li>
+                    <li><a href="#" class="nav-link">Teacher Performance Reports</a></li>
+                    <li><a href="#" class="nav-link">Finance & Fees Reports</a></li>
+                    <li><a href="#" class="nav-link">Compliance Audit</a></li>
+                    <li><a href="#" class="nav-link">Dashboards</a></li>
+                    <li><a href="#" class="nav-link">Custom Reports</a></li>
+                </ul>
+            </li>
+
+            <!-- Logout -->
+            <li class="nav-item mt-auto logout">
+                <a class="nav-link" href="#">
+                    <i class='bx bx-log-out'></i>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="content">
+        <h3>Dashboard</h3>
+        <p>Welcome to the Competency Based Education ERP</p>
+    </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="../js/bootstrap.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    document.getElementById("toggleBtn").addEventListener("click", function () {
+        document.getElementById("sidebar").classList.toggle("collapsed");
+    });
+</script>
+
+</body>
+</html>
